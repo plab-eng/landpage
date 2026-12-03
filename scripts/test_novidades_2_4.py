@@ -56,6 +56,17 @@ class AlemDoRevit(unittest.TestCase):
             self.assertNotIn("Em desenvolvimento", cartoes[nome], nome)
         self.assertIn("Revit grátis", cartoes["Clash Works"])
 
+    def test_botoes_do_civil_e_navis_vem_com_a_assinatura(self):
+        # 03/12/2026, José: os botões do Civil 3D e do Navisworks vêm com o Júnior em diante;
+        # nada de preço sob consulta.
+        sec = texto(self.secao)
+        self.assertNotIn("sob consulta", sec.lower())
+        self.assertNotIn("proposta", sec.lower())
+        for nome in ("Civil 3D", "Navisworks"):
+            c = next(x for x in self.cad.select(".botao-card") if texto(x.h3) == nome)
+            self.assertIn("Botões: a partir do Júnior", texto(c), nome)
+        self.assertIsNotNone(self.secao.select_one('a[href="#assistant"]'))
+
 
 class Assistant(unittest.TestCase):
     def setUp(self):
