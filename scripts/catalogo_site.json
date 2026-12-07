@@ -15,6 +15,7 @@
   },
   "renomear": {
     "PLAB_Mep_QuedaTensao": "Calcular Queda de Tensão",
+    "PLAB_Mep_Eletrodutos": "Eletrodutos",
     "PLAB_Mep_TagsHidAutomatica": "Tag Automática",
     "PLAB_Tools_CotaAutomatica": "Cota Automática"
   },
@@ -36,7 +37,7 @@
     "mep": [
       "Conectar Tubos",
       "Anotar Circuitos, Conduletes e Disjuntores",
-      "Quadros: monitorar e redimensionar",
+      "Quadros: redimensionar",
       "Verificador NBR 5410",
       "Croqui → Hidrossanitário",
       "Prumadas, suportes e seta de fluxo",
